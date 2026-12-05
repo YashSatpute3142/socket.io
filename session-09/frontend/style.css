@@ -1,0 +1,96 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 550px;
+    margin: auto;
+    padding: 25px;
+    background: #1f2937;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+section {
+    background: #374151;
+    padding: 18px;
+    margin-top: 18px;
+    border-radius: 10px;
+}
+
+#status {
+    text-align: center;
+    color: #4ade80;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 7px;
+    outline: none;
+}
+
+button {
+    padding: 11px 14px;
+    margin: 4px 2px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#room-list {
+    margin-top: 12px;
+    padding-left: 22px;
+}
+
+#room-list li {
+    margin: 8px 0;
+}
+
+#error {
+    color: #f87171;
+    margin-top: 15px;
+}
+
+.message {
+    background: #111827;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.message small {
+    display: block;
+    margin-top: 6px;
+    color: #9ca3af;
+}

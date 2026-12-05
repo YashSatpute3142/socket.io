@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Socket.IO Room Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Room Manager</h1>
+
+        <p id="status">Connecting...</p>
+
+        <section>
+            <h2>Join or Leave Room</h2>
+
+            <input
+                type="text"
+                id="room-input"
+                placeholder="Enter room name"
+            >
+
+            <button id="join-btn">Join Room</button>
+
+            <button id="leave-btn">Leave Room</button>
+        </section>
+
+        <section>
+            <h2>Your Rooms</h2>
+
+            <button id="refresh-btn">Refresh Rooms</button>
+
+            <ul id="room-list"></ul>
+        </section>
+
+        <section>
+            <h2>Send Room Message</h2>
+
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Enter message"
+            >
+
+            <button id="send-btn">Send Message</button>
+        </section>
+
+        <p id="error"></p>
+
+        <section>
+            <h2>Room Messages</h2>
+
+            <div id="messages"></div>
+        </section>
+
+    </div>
+
+    <script src="http://localhost:3000/socket.io/socket.io.js"></script>
+
+    <script src="client.js"></script>
+
+</body>
+
+</html>

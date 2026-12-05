@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Socket.IO Lifecycle Monitor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Connection Monitor</h1>
+
+        <div id="status" class="status connecting">
+            Connecting...
+        </div>
+
+        <div class="info">
+            <p>Socket ID:</p>
+            <strong id="socket-id">Not connected</strong>
+        </div>
+
+        <div class="info">
+            <p>Transport:</p>
+            <strong id="transport">Waiting...</strong>
+        </div>
+
+        <div class="info">
+            <p>Reconnect attempts:</p>
+            <strong id="attempts">0</strong>
+        </div>
+
+        <div class="info">
+            <p>Server message:</p>
+            <strong id="server-message">Waiting...</strong>
+        </div>
+
+        <h2>Connection Logs</h2>
+
+        <div id="logs"></div>
+
+        <button id="disconnect-btn">
+            Disconnect
+        </button>
+
+        <button id="connect-btn">
+            Connect
+        </button>
+
+    </div>
+
+    <script src="http://localhost:3000/socket.io/socket.io.js"></script>
+
+    <script src="client.js"></script>
+
+</body>
+
+</html>

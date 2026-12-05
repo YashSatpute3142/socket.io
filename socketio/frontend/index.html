@@ -1,4 +1,4 @@
-
+<!-- 
 <!DOCTYPE html>
 <html lang="en">
 
@@ -41,4 +41,60 @@
 
 </body>
 
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Socket.IO Group Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Group Chat</h1>
+
+        <p id="status">Connecting...</p>
+
+        <p id="welcome"></p>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Enter username"
+            value="User"
+        >
+
+        <form id="message-form">
+
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Enter message"
+                autocomplete="off"
+            >
+
+            <button type="submit">Send</button>
+
+        </form>
+
+        <p id="error"></p>
+
+        <div id="messages"></div>
+
+    </div>
+
+    <script src="http://localhost:3000/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+
+</body>
+
 </html>
+
+

@@ -78,3 +78,19 @@ button:hover {
     border-radius: 8px;
     overflow-wrap: anywhere;
 }
+
+.message {
+    background: #374151;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.message p {
+    margin: 8px 0;
+}
+
+.message small {
+    color: #9ca3af;
+}
