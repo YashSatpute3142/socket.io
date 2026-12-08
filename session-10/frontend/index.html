@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Session 10 - Multi Room Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Multi-Room Chat</h1>
+
+        <p id="status">Connecting...</p>
+
+        <section class="panel">
+            <label for="username">Username</label>
+            <input id="username" placeholder="Enter your username">
+
+            <label for="room">Select Room</label>
+            <select id="room">
+                <option value="javascript">JavaScript</option>
+                <option value="react">React</option>
+                <option value="nodejs">Node.js</option>
+            </select>
+
+            <div class="buttons">
+                <button id="joinBtn">Join Room</button>
+                <button id="leaveBtn">Leave Room</button>
+                <button id="refreshBtn">Refresh Rooms</button>
+            </div>
+
+            <p>Your rooms: <span id="rooms">None</span></p>
+        </section>
+
+        <section class="panel">
+            <h2>Room Message</h2>
+
+            <input
+                id="message"
+                placeholder="Write a message..."
+            >
+
+            <button id="sendBtn">Send to Room</button>
+
+            <p class="hint">
+                Your own message is displayed locally.
+                Other room members receive it from the server.
+            </p>
+        </section>
+
+        <section class="panel">
+            <h2>Multi-Room Announcement</h2>
+
+            <input
+                id="announcement"
+                placeholder="Announcement for JavaScript and React"
+            >
+
+            <button id="announcementBtn">
+                Send to JavaScript + React
+            </button>
+        </section>
+
+        <section class="panel">
+            <h2>Chat Messages</h2>
+            <div id="messages"></div>
+        </section>
+    </main>
+
+    <script src="http://localhost:3000/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
