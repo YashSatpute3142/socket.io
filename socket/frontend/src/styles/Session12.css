@@ -1,0 +1,294 @@
+/* Session12.css */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #f1faf8;
+    --surface: #ffffff;
+    --text: #203b3b;
+    --muted: #748b89;
+    --border: #deeeea;
+
+    --green: #159b83;
+    --green-light: #e4f7f1;
+
+    --blue: #438bd5;
+    --blue-light: #eaf3ff;
+
+    --yellow: #f2b94b;
+    --yellow-light: #fff7e5;
+
+    --red: #dc626d;
+    --red-light: #fff0f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Main Container */
+
+.session12-container {
+    min-height: 100vh;
+    padding: 55px 20px;
+}
+
+/* Header */
+
+.session12-header {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.session12-header > p {
+    display: inline-block;
+    padding: 8px 16px;
+    margin-bottom: 17px;
+    border-radius: 30px;
+    background: var(--green-light);
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.session12-header h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px, 5vw, 46px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 10px;
+}
+
+.session12-header span {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* ACK Card */
+
+.ack-card {
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 32px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(35, 100, 85, 0.07);
+    transition: box-shadow 0.25s ease;
+}
+
+.ack-card:hover {
+    box-shadow: 0 15px 40px rgba(35, 100, 85, 0.11);
+}
+
+/* Connection Status */
+
+.connection-status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 16px;
+    margin-bottom: 28px;
+    border: 1px solid #dcefe9;
+    border-radius: 11px;
+    background: #f4fbf8;
+}
+
+.connection-status span {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.connection-status strong {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Form Content */
+
+.ack-card h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.ack-card > p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* Textarea */
+
+.ack-card textarea {
+    display: block;
+    width: 100%;
+    min-height: 145px;
+    resize: vertical;
+    padding: 16px;
+    margin-bottom: 17px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    outline: none;
+    background: #fbfefd;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ack-card textarea::placeholder {
+    color: #a4b5b2;
+}
+
+.ack-card textarea:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(21, 155, 131, 0.12);
+}
+
+/* Submit Button */
+
+.ack-card button {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 11px;
+    background: var(--green);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.ack-card button:hover:not(:disabled) {
+    background: #10866f;
+    transform: translateY(-2px);
+}
+
+.ack-card button:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.ack-card button:disabled {
+    background: #a9cbc2;
+    cursor: not-allowed;
+}
+
+/* ACK Result */
+
+.ack-result {
+    padding: 20px;
+    margin-top: 24px;
+    border: 1px solid;
+    border-radius: 13px;
+    animation: resultAppear 0.3s ease;
+}
+
+.ack-result h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.ack-result > p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.ack-result.success {
+    background: var(--green-light);
+    border-color: #bce8d9;
+    color: #14765f;
+}
+
+.ack-result.error {
+    background: var(--red-light);
+    border-color: #f4caca;
+    color: #bd4d59;
+}
+
+/* Saved Task Details */
+
+.saved-task {
+    padding: 15px;
+    margin-top: 17px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.75);
+}
+
+.saved-task strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--muted);
+}
+
+.saved-task p {
+    margin-bottom: 13px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+
+.saved-task p:last-child {
+    margin-bottom: 0;
+}
+
+/* Animation */
+
+@keyframes resultAppear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .session12-container {
+        padding: 35px 16px;
+    }
+
+    .session12-header {
+        margin-bottom: 30px;
+    }
+
+    .ack-card {
+        padding: 22px;
+        border-radius: 17px;
+    }
+
+    .ack-card h2 {
+        font-size: 20px;
+    }
+
+    .ack-card textarea {
+        min-height: 125px;
+    }
+}
