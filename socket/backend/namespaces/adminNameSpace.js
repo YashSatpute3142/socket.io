@@ -49,4 +49,4 @@ function setupAdminNamespace(io) {
     return adminNamespace
 }
 
-module.exports = setupAdminNamespace;
+export default setupAdminNamespace;

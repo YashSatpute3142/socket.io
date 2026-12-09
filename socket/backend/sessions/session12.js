@@ -71,4 +71,4 @@ function setupAckNamespace(io) {
     return ackNamespace;
 }
 
-module.exports = setupAckNamespace;
+export default setupAckNamespace;

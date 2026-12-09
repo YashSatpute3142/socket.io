@@ -1,0 +1,340 @@
+/* Session14.css */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #f1f9ff;
+    --surface: #ffffff;
+    --text: #23354d;
+    --muted: #7d8da2;
+    --border: #e1ebf4;
+
+    --blue: #3979d5;
+    --blue-light: #eaf2ff;
+
+    --teal: #13a89e;
+    --teal-light: #e5f8f5;
+
+    --lime: #8bbd43;
+    --lime-light: #f2f9e8;
+
+    --red: #df626c;
+    --red-light: #fff0f1;
+
+    --shadow: 0 12px 35px rgba(43, 83, 124, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Main Layout */
+
+.session14 {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 55px 20px;
+}
+
+/* Main Card */
+
+.session14-card {
+    width: 100%;
+    max-width: 720px;
+    padding: 34px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 23px;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.25s ease;
+}
+
+.session14-card:hover {
+    box-shadow: 0 16px 42px rgba(43, 83, 124, 0.12);
+}
+
+/* Header */
+
+.session14-card h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(25px, 4vw, 34px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--text);
+    margin-bottom: 10px;
+}
+
+.session14-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+/* Authentication Field */
+
+.session14-field {
+    margin-bottom: 13px;
+}
+
+.session14-field label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.session14-field input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    outline: none;
+    background: #fbfdff;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.session14-field input::placeholder {
+    color: #a7b4c3;
+}
+
+.session14-field input:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(57, 121, 213, 0.12);
+}
+
+/* Token Hint */
+
+.session14-hint {
+    padding: 13px 16px;
+    margin-bottom: 22px;
+    border: 1px solid #d7eee9;
+    border-radius: 10px;
+    background: var(--teal-light);
+    color: #258c82;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.9;
+}
+
+/* Connect / Disconnect Buttons */
+
+.session14-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.session14-buttons button {
+    padding: 14px 18px;
+    border: none;
+    border-radius: 10px;
+    background: var(--blue);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.session14-buttons .disconnect-btn {
+    background: var(--red);
+}
+
+.session14-buttons button:hover {
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+}
+
+.session14-buttons button:active {
+    transform: scale(0.98);
+}
+
+/* Connection and User Information */
+
+.session14-info {
+    padding: 17px 18px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #f8fbff;
+}
+
+.session14-info p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+    color: var(--muted);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.session14-info p:last-child {
+    margin-bottom: 0;
+}
+
+.session14-info strong {
+    color: var(--text);
+    font-weight: 700;
+}
+
+/* Protected Actions */
+
+.session14-actions {
+    padding: 21px;
+    border: 1px solid #dcece8;
+    border-radius: 14px;
+    background: #f5fbf9;
+}
+
+.session14-actions h3,
+.session14-logs h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.session14-actions button {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 11px;
+    border: none;
+    border-radius: 10px;
+    background: var(--teal);
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.session14-actions button:last-child {
+    margin-bottom: 0;
+    background: var(--lime);
+    color: #30451b;
+}
+
+.session14-actions button:hover {
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+}
+
+.session14-actions button:active {
+    transform: scale(0.98);
+}
+
+/* Action Result */
+
+.session14-result {
+    padding: 16px 18px;
+    margin-top: 20px;
+    border: 1px solid #cde8df;
+    border-left: 4px solid var(--teal);
+    border-radius: 10px;
+    background: var(--teal-light);
+    color: #237f75;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    animation: fadeIn 0.25s ease;
+}
+
+/* Activity Logs */
+
+.session14-logs {
+    margin-top: 26px;
+    padding: 21px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: #fafcff;
+}
+
+.session14-logs h3 {
+    margin-bottom: 15px;
+}
+
+.session14-logs > p {
+    padding: 11px 13px;
+    margin-bottom: 9px;
+    border: 1px solid #e9eff6;
+    border-radius: 8px;
+    background: white;
+    color: #65758a;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.session14-logs > p:last-child {
+    margin-bottom: 0;
+}
+
+.session14-logs > p:only-child {
+    color: #a0aaba;
+    text-align: center;
+    background: transparent;
+    border-style: dashed;
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .session14 {
+        padding: 30px 15px;
+    }
+
+    .session14-card {
+        padding: 23px;
+        border-radius: 17px;
+    }
+
+    .session14-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .session14-actions,
+    .session14-logs {
+        padding: 17px;
+    }
+}
+
+@media (max-width: 380px) {
+    .session14-card {
+        padding: 18px;
+    }
+}

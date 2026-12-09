@@ -92,4 +92,4 @@ function setupSession13(io) {
     return errorNamespace;
 }
 
-module.exports = setupSession13;
+export default setupSession13;

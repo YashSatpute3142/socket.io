@@ -1,12 +1,13 @@
-const express = require("express");
-const http = require("http");
-const { Server } = require("socket.io");
-const setupChatNamespace = require("./namespaces/chatNameSpaces");
-const setupAdminNamespace = require("./namespaces/adminNameSpace");
-const setupAckNamespace = require("./sessions/session12");
-const setupSession13 = require("./sessions/Session13");
+import express from "express";
+import http from "http";
+import { Server } from "socket.io";
 
+import setupChatNamespace from "./namespaces/chatNameSpaces.js";
+import setupAdminNamespace from "./namespaces/adminNameSpace.js";
 
+import setupAckNamespace from "./sessions/session12.js";
+import setupSession13 from "./sessions/Session13.js";
+import setupSession14 from "./sessions/Session14.js";
 
 const app = express();
 const server = http.createServer(app);
@@ -28,14 +29,16 @@ app.get("/", (req, res) => {
 setupChatNamespace(io);
 setupAdminNamespace(io);
 setupAckNamespace(io);
-setupSession13(io)
+setupSession13(io);
+setupSession14(io);
 
 server.listen(PORT, () => {
     console.log(`Server running on http://localhost:${PORT}`);
+
     console.log("Available namespaces:");
     console.log("/chat");
     console.log("/admin");
     console.log("/ack");
-    console.log("/error");
-    
+    console.log("/errors");
+    console.log("/protected");
 });

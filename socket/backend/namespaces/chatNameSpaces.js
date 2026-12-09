@@ -51,4 +51,4 @@ function setupChatNamespace(io) {
     return chatNamespace;
 }
 
-module.exports = setupChatNamespace;
+export default setupChatNamespace;
