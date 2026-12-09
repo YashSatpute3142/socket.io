@@ -1,0 +1,361 @@
+/* Session15.css */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #f5f7ff;
+    --surface: #ffffff;
+    --text: #292e49;
+    --muted: #858ba3;
+    --border: #e5e8f3;
+
+    --indigo: #635bdb;
+    --indigo-light: #efeeff;
+
+    --aqua: #16a99a;
+    --aqua-light: #e7f8f5;
+
+    --orange: #f19a55;
+    --orange-light: #fff3e8;
+
+    --green: #219b70;
+    --green-light: #e8f8ef;
+
+    --red: #df626c;
+    --red-light: #fff0f1;
+
+    --shadow: 0 12px 35px rgba(61, 62, 120, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Main Layout */
+
+.session15 {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 55px 20px;
+}
+
+/* Main Card */
+
+.session15-card {
+    width: 100%;
+    max-width: 740px;
+    padding: 34px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 23px;
+    box-shadow: var(--shadow);
+}
+
+/* Header */
+
+.session15-card h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(27px, 4vw, 36px);
+    font-weight: 800;
+    letter-spacing: -1.2px;
+    margin-bottom: 10px;
+}
+
+.session15-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+/* Input Fields */
+
+.session15-field {
+    margin-bottom: 17px;
+}
+
+.session15-field label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.session15-field input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    outline: none;
+    background: #fcfcff;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.session15-field input::placeholder {
+    color: #a9adc0;
+}
+
+.session15-field input:focus {
+    border-color: var(--indigo);
+    box-shadow: 0 0 0 3px rgba(99, 91, 219, 0.12);
+}
+
+/* Demo Credentials */
+
+.session15-hint {
+    padding: 14px 16px;
+    margin: 20px 0;
+    border: 1px solid #d9eee9;
+    border-radius: 11px;
+    background: var(--aqua-light);
+    color: #238b7e;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.9;
+}
+
+/* Main Buttons */
+
+.session15-buttons {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 0.8fr;
+    gap: 11px;
+    margin-bottom: 24px;
+}
+
+.session15-buttons button {
+    min-height: 48px;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    background: var(--indigo);
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.session15-buttons button:nth-child(2) {
+    background: var(--aqua);
+}
+
+.session15-buttons .session15-logout {
+    background: var(--orange);
+    color: #51351e;
+}
+
+.session15-buttons button:hover:not(:disabled) {
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+}
+
+.session15-buttons button:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.session15-buttons button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* User and Authentication Information */
+
+.session15-info {
+    padding: 18px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #f8f8ff;
+}
+
+.session15-info p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 11px;
+    color: var(--muted);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.session15-info p:last-child {
+    margin-bottom: 0;
+}
+
+.session15-info strong {
+    color: var(--text);
+    font-weight: 700;
+}
+
+/* Protected Actions */
+
+.session15-actions {
+    padding: 21px;
+    border: 1px solid #dcece8;
+    border-radius: 14px;
+    background: #f4fbf9;
+}
+
+.session15-actions h3,
+.session15-logs h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.session15-actions button {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 11px;
+    border: none;
+    border-radius: 10px;
+    background: var(--aqua);
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.session15-actions button:last-child {
+    margin-bottom: 0;
+    background: var(--orange);
+    color: #51351e;
+}
+
+.session15-actions button:hover {
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+}
+
+.session15-actions button:active {
+    transform: scale(0.98);
+}
+
+/* Result Message */
+
+.session15-result {
+    padding: 16px 18px;
+    margin-top: 20px;
+    border: 1px solid #d8d5ff;
+    border-left: 4px solid var(--indigo);
+    border-radius: 10px;
+    background: var(--indigo-light);
+    color: #514ab5;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    animation: fadeIn 0.25s ease;
+}
+
+/* Activity Logs */
+
+.session15-logs {
+    margin-top: 26px;
+    padding: 21px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: #fafaff;
+}
+
+.session15-logs h3 {
+    margin-bottom: 15px;
+}
+
+.session15-logs > p {
+    padding: 11px 13px;
+    margin-bottom: 9px;
+    border: 1px solid #e9e8f5;
+    border-radius: 8px;
+    background: white;
+    color: #70758c;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.session15-logs > p:last-child {
+    margin-bottom: 0;
+}
+
+.session15-logs > p:only-child {
+    padding: 18px;
+    border-style: dashed;
+    background: transparent;
+    color: #a0a4b5;
+    text-align: center;
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    .session15 {
+        padding: 30px 15px;
+    }
+
+    .session15-card {
+        padding: 23px;
+        border-radius: 17px;
+    }
+
+    .session15-buttons {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .session15-buttons button:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .session15-actions,
+    .session15-logs {
+        padding: 17px;
+    }
+}
+
+@media (max-width: 380px) {
+    .session15-card {
+        padding: 18px;
+    }
+
+    .session15-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .session15-buttons button:first-child {
+        grid-column: auto;
+    }
+}
