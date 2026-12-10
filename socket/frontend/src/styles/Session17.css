@@ -1,0 +1,252 @@
+/* Session17.css */
+
+.session17 {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: #f3f5ff;
+    color: #263452;
+    font-family: "Segoe UI", sans-serif;
+    box-sizing: border-box;
+}
+
+.session17 > h1 {
+    max-width: 950px;
+    margin: 0 auto 28px;
+    color: #423c91;
+    font-size: 30px;
+    font-weight: 750;
+}
+
+/* Common Panels */
+
+.s17-panel {
+    max-width: 950px;
+    margin: 0 auto 22px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e2e5f3;
+    border-radius: 17px;
+    box-shadow: 0 7px 22px rgba(55, 65, 120, 0.06);
+}
+
+.s17-panel h2 {
+    margin: 0 0 20px;
+    color: #373d78;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+/* Labels and Inputs */
+
+.s17-panel label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #4c5875;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.s17-panel input,
+.s17-panel select {
+    width: 100%;
+    padding: 13px 15px;
+    background: #f9faff;
+    border: 1px solid #dce1f0;
+    border-radius: 10px;
+    outline: none;
+    color: #293754;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.s17-panel input:focus,
+.s17-panel select:focus {
+    border-color: #7770dc;
+    box-shadow: 0 0 0 3px rgba(119, 112, 220, 0.13);
+}
+
+/* Buttons */
+
+.s17-panel button {
+    padding: 12px 21px;
+    margin: 15px 9px 0 0;
+    border: none;
+    border-radius: 10px;
+    background: #655bd5;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.s17-panel button:hover:not(:disabled) {
+    background: #5147bd;
+    transform: translateY(-1px);
+}
+
+.s17-panel button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Login Form */
+
+.s17-panel form button[type="submit"] {
+    width: 100%;
+    margin-top: 22px;
+}
+
+/* Account Section */
+
+.s17-panel > p {
+    margin: 12px 0;
+    padding: 12px 15px;
+    color: #53627d;
+    background: #f5f7ff;
+    border-radius: 9px;
+    font-size: 15px;
+}
+
+.s17-panel > p strong {
+    color: #4842a5;
+}
+
+/* Account Buttons */
+
+.s17-panel button:nth-of-type(1) {
+    background: #16a994;
+}
+
+.s17-panel button:nth-of-type(1):hover:not(:disabled) {
+    background: #108c7b;
+}
+
+.s17-panel button:nth-of-type(2) {
+    background: #e9a04f;
+    color: #392a17;
+}
+
+.s17-panel button:nth-of-type(2):hover:not(:disabled) {
+    background: #d88a36;
+}
+
+.s17-panel button:nth-of-type(3) {
+    background: #e87575;
+}
+
+.s17-panel button:nth-of-type(3):hover:not(:disabled) {
+    background: #d65d5d;
+}
+
+/* Send Message Section */
+
+.s17-panel form input {
+    margin-bottom: 5px;
+}
+
+.s17-panel form select {
+    margin-bottom: 5px;
+}
+
+/* Message Cards */
+
+.s17-message {
+    padding: 17px 19px;
+    margin-bottom: 13px;
+    background: #eef5ff;
+    border: 1px solid #dce9fa;
+    border-left: 4px solid #6599e5;
+    border-radius: 11px;
+    overflow-wrap: anywhere;
+}
+
+.s17-message strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #3868a7;
+    font-size: 14px;
+}
+
+.s17-message p {
+    margin: 0 0 9px;
+    color: #35445c;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.s17-message small {
+    display: block;
+    color: #8492a8;
+    font-size: 12px;
+    text-align: right;
+}
+
+/* Empty Messages */
+
+.s17-panel > p:only-child {
+    color: #8993a8;
+    text-align: center;
+}
+
+/* Connection Logs */
+
+.s17-log {
+    padding: 12px 15px;
+    margin: 0 0 10px;
+    color: #596780;
+    background: #f5f4ff;
+    border: 1px solid #e6e2fb;
+    border-radius: 9px;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.s17-log:last-child {
+    margin-bottom: 0;
+}
+
+/* Error Message */
+
+.s17-error {
+    max-width: 950px;
+    margin: 0 auto 20px;
+    padding: 16px 20px;
+    color: #a33f48;
+    background: #fff0f0;
+    border: 1px solid #f5d0d2;
+    border-left: 5px solid #e46d76;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 600px) {
+    .session17 {
+        padding: 22px 12px;
+    }
+
+    .session17 > h1 {
+        font-size: 24px;
+    }
+
+    .s17-panel {
+        padding: 19px;
+        border-radius: 13px;
+    }
+
+    .s17-panel h2 {
+        font-size: 19px;
+    }
+
+    .s17-panel button {
+        margin-right: 5px;
+        padding: 11px 14px;
+    }
+}
