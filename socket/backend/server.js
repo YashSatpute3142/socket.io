@@ -15,6 +15,8 @@ import setupSession14 from "./sessions/Session14.js";
 import setupSession15 from "./sessions/Session15.js";
 import setupSession16 from "./sessions/Session16.js";
 import setupSession17 from "./sessions/Session17.js";
+import setupSession18 from "./sessions/Session18.js";
+import setupSession19 from "./sessions/Session19.js";
 
 const app = express();
 const server = http.createServer(app);
@@ -53,6 +55,8 @@ setupSession14(io);
 setupSession15(io);
 setupSession16(io);
 setupSession17(io);
+setupSession18(io);
+setupSession19(io);
 
 // JWT Login API
 app.post("/api/login", (req, res) => {
@@ -121,4 +125,6 @@ server.listen(PORT, () => {
     console.log("/errors");
     console.log("/protected");
     console.log("/jwt");
+    console.log("/volatile");
+    console.log("/delivery");
 });

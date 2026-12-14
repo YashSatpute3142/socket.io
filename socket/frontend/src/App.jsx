@@ -6,6 +6,9 @@ import Session14 from "./sessions/Session14";
 import Session15 from "./sessions/Session15";
 import Session16 from "./sessions/Session16";
 import Session17 from "./sessions/Session17";
+import Session18 from "./sessions/Session18";
+import Session19 from "./sessions/Session19";
+
 
 function App() {
   return(
@@ -15,7 +18,9 @@ function App() {
         // <Session14 />
         // <Session15 />
         // <Session16 />
-        <Session17 />
+        // <Session17 />
+        // <Session18 />
+        <Session19 />
 
   )
 }

@@ -1,0 +1,296 @@
+/* Session19.css */
+
+.session19 {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: #f5f8fc;
+    color: #293750;
+    font-family: "Segoe UI", sans-serif;
+    box-sizing: border-box;
+}
+
+.session19 > h1 {
+    max-width: 950px;
+    margin: 0 auto 28px;
+    color: #24558d;
+    font-size: 30px;
+    font-weight: 750;
+}
+
+/* Common Panels */
+
+.s19-panel {
+    max-width: 950px;
+    margin: 0 auto 22px;
+    padding: 26px;
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 17px;
+    box-shadow: 0 7px 22px rgba(39, 69, 105, 0.06);
+}
+
+.s19-panel h2 {
+    margin: 0 0 20px;
+    color: #24558d;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+/* Labels */
+
+.s19-panel label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #52627a;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+/* Inputs */
+
+.s19-panel input:not([type="checkbox"]),
+.s19-panel select {
+    width: 100%;
+    padding: 13px 15px;
+    color: #293750;
+    background: #f9fbfe;
+    border: 1px solid #dce5ef;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.s19-panel input:not([type="checkbox"]):focus,
+.s19-panel select:focus {
+    border-color: #339cbb;
+    box-shadow: 0 0 0 3px rgba(51, 156, 187, 0.13);
+}
+
+/* Buttons */
+
+.s19-panel button {
+    padding: 12px 22px;
+    margin: 15px 10px 0 0;
+    color: #ffffff;
+    background: #347fc1;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.s19-panel button:hover:not(:disabled) {
+    background: #246aa8;
+    transform: translateY(-1px);
+}
+
+.s19-panel button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Login */
+
+.s19-panel form > button[type="submit"] {
+    width: 100%;
+    margin-top: 22px;
+    background: #e7a82e;
+    color: #382b12;
+}
+
+.s19-panel form > button[type="submit"]:hover:not(:disabled) {
+    background: #d39319;
+}
+
+/* Connection Information */
+
+.s19-panel > p:not(.s19-hint) {
+    padding: 12px 15px;
+    margin: 10px 0;
+    color: #4d6279;
+    background: #eff7fc;
+    border-radius: 9px;
+    font-size: 15px;
+}
+
+/* Connection Buttons */
+
+.s19-panel > button:first-of-type {
+    background: #16a58f;
+}
+
+.s19-panel > button:first-of-type:hover:not(:disabled) {
+    background: #108675;
+}
+
+.s19-panel > button:last-of-type {
+    background: #e88a58;
+    color: #392719;
+}
+
+.s19-panel > button:last-of-type:hover:not(:disabled) {
+    background: #d97542;
+}
+
+/* Reliable Message Form */
+
+.s19-panel form select {
+    margin-bottom: 5px;
+}
+
+.s19-panel form > input:not([type="checkbox"]) {
+    margin-bottom: 8px;
+}
+
+.s19-panel form > button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    background: #16a58f;
+    color: #ffffff;
+}
+
+.s19-panel form > button[type="submit"]:hover:not(:disabled) {
+    background: #108675;
+}
+
+/* ACK Loss Checkbox */
+
+.s19-panel .s19-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 13px 15px;
+    margin: 15px 0 5px;
+    color: #765c20;
+    background: #fff8e5;
+    border: 1px solid #f3e5b9;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.s19-panel .s19-checkbox input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    margin: 0;
+    accent-color: #d69b24;
+    cursor: pointer;
+}
+
+/* Hint */
+
+.s19-panel .s19-hint {
+    padding: 13px 16px;
+    margin: 17px 0 0;
+    color: #426b8b;
+    background: #edf6ff;
+    border-left: 4px solid #5a9dd2;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Message Cards */
+
+.s19-message {
+    padding: 17px 19px;
+    margin-bottom: 13px;
+    background: #eff8f6;
+    border: 1px solid #d5ece5;
+    border-left: 4px solid #20a48d;
+    border-radius: 11px;
+    overflow-wrap: anywhere;
+}
+
+.s19-message strong {
+    display: block;
+    margin-bottom: 9px;
+    color: #168472;
+    font-size: 14px;
+}
+
+.s19-message p {
+    margin: 0 0 10px;
+    color: #35475d;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.s19-message small {
+    color: #8190a2;
+    font-size: 12px;
+}
+
+/* Empty Messages */
+
+.s19-panel > p:only-child {
+    color: #8995a6;
+    text-align: center;
+}
+
+/* Delivery Logs */
+
+.s19-log {
+    padding: 12px 15px;
+    margin: 0 0 10px;
+    color: #586981;
+    background: #f5f7fc;
+    border: 1px solid #e5eaf2;
+    border-radius: 9px;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.s19-log:last-child {
+    margin-bottom: 0;
+}
+
+/* Error Message */
+
+.s19-error {
+    max-width: 950px;
+    padding: 16px 20px;
+    margin: 0 auto 22px;
+    color: #a33f46;
+    background: #fff0ef;
+    border: 1px solid #f3d2d0;
+    border-left: 5px solid #e4776e;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    .session19 {
+        padding: 22px 12px;
+    }
+
+    .session19 > h1 {
+        font-size: 24px;
+    }
+
+    .s19-panel {
+        padding: 19px;
+        border-radius: 13px;
+    }
+
+    .s19-panel h2 {
+        font-size: 19px;
+    }
+
+    .s19-panel button {
+        padding: 11px 15px;
+    }
+}

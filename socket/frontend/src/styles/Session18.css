@@ -1,0 +1,176 @@
+/* Session18.css */
+
+.session18 {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: #f4f6ff;
+    color: #283550;
+    font-family: "Segoe UI", sans-serif;
+    box-sizing: border-box;
+}
+
+.session18 h1 {
+    max-width: 1000px;
+    margin: 0 auto 25px;
+    color: #433b91;
+    font-size: 30px;
+    font-weight: 750;
+}
+
+/* Connection Status */
+
+.s18-status {
+    max-width: 950px;
+    margin: 0 auto 22px;
+    padding: 16px 20px;
+    color: #087c6e;
+    background: #e3f8f2;
+    border: 1px solid #c8eee3;
+    border-left: 5px solid #19ad91;
+    border-radius: 11px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* Cursor Tracking Board */
+
+.s18-board {
+    position: relative;
+    max-width: 950px;
+    height: 430px;
+    margin: 0 auto 22px;
+    overflow: hidden;
+    background-color: #ffffff;
+    background-image:
+        linear-gradient(#e8eaf5 1px, transparent 1px),
+        linear-gradient(90deg, #e8eaf5 1px, transparent 1px);
+    background-size: 30px 30px;
+    border: 2px solid #dcdff0;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(54, 62, 115, 0.07);
+    cursor: crosshair;
+}
+
+.s18-board > p {
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    z-index: 1;
+    width: max-content;
+    max-width: 90%;
+    padding: 10px 17px;
+    margin: 0;
+    transform: translateX(-50%);
+    color: #626d88;
+    background: #f2f0ff;
+    border: 1px solid #e1ddfa;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    pointer-events: none;
+}
+
+/* Remote Cursor */
+
+.s18-remote-cursor {
+    position: absolute;
+    z-index: 2;
+    width: 17px;
+    height: 17px;
+    background: #f07852;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 2px 12px rgba(240, 120, 82, 0.45);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.s18-remote-cursor span {
+    position: absolute;
+    top: 22px;
+    left: 10px;
+    padding: 6px 11px;
+    color: #ffffff;
+    background: #e66c49;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Statistics */
+
+.s18-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 950px;
+    margin: 0 auto 22px;
+}
+
+.s18-stats p {
+    padding: 23px;
+    margin: 0;
+    color: #3f4c70;
+    background: #ffffff;
+    border: 1px solid #e1e5f0;
+    border-radius: 14px;
+    box-shadow: 0 5px 16px rgba(54, 62, 115, 0.05);
+    font-size: 16px;
+    font-weight: 650;
+    text-align: center;
+}
+
+.s18-stats p:first-child {
+    border-top: 4px solid #6960d7;
+}
+
+.s18-stats p:last-child {
+    border-top: 4px solid #20ae9b;
+}
+
+/* Instructions */
+
+.session18 > p:last-child {
+    max-width: 950px;
+    padding: 17px 20px;
+    margin: 0 auto;
+    color: #52678a;
+    background: #eaf3ff;
+    border: 1px solid #d6e6fb;
+    border-radius: 11px;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    .session18 {
+        padding: 22px 12px;
+    }
+
+    .session18 h1 {
+        font-size: 24px;
+    }
+
+    .s18-board {
+        height: 350px;
+        border-radius: 13px;
+    }
+
+    .s18-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .s18-stats p {
+        padding: 18px;
+    }
+
+    .s18-board > p {
+        font-size: 12px;
+    }
+}
