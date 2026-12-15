@@ -20,6 +20,8 @@ import setupSession18 from "./sessions/Session18.js";
 import setupSession19 from "./sessions/Session19.js";
 import setupSession20 from "./sessions/Session20.js";
 import setupSession21 from "./sessions/Session21.js";
+import setupSession22 from "./sessions/Session22.js";
+import setupSession23 from "./sessions/Session23.js";
 
 
 
@@ -133,6 +135,8 @@ async function startServer() {
         setupSession19(io);
         setupSession20(io);
         setupSession21(io);
+        setupSession22(io);
+        setupSession23(io);
 
         console.log("All Socket.IO namespaces registered");
 
@@ -151,6 +155,8 @@ async function startServer() {
             console.log("/delivery");
             console.log("/architecture");
             console.log("/database-chat");
+            console.log("/presence");
+            console.log("/receipts");
         });
 
     } catch (error) {

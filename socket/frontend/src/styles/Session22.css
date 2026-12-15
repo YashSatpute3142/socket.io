@@ -1,0 +1,271 @@
+/* Session22.css */
+
+.session22 {
+    min-height: 100vh;
+    padding: 35px 24px;
+    background: #f1f7f8;
+    color: #263747;
+    font-family: Arial, sans-serif;
+}
+
+.session22 h1 {
+    text-align: center;
+    color: #183d59;
+    font-size: 30px;
+    margin-bottom: 32px;
+}
+
+.session22 h2 {
+    color: #197b70;
+    font-size: 21px;
+    margin: 0 0 20px;
+}
+
+/* Login */
+
+.s22-login {
+    max-width: 420px;
+    margin: 0 auto 25px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #dce9e9;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(30, 75, 83, 0.07);
+}
+
+.s22-login input {
+    display: block;
+    width: 100%;
+    padding: 13px 14px;
+    margin-bottom: 15px;
+    border: 1px solid #cbdcdd;
+    border-radius: 8px;
+    background: #fbfefe;
+    color: #263747;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.s22-login input:focus {
+    border-color: #27a58d;
+    box-shadow: 0 0 0 3px rgba(39, 165, 141, 0.12);
+}
+
+/* Buttons */
+
+.session22 button {
+    padding: 11px 18px;
+    margin: 5px 8px 5px 0;
+    border: none;
+    border-radius: 8px;
+    background: #197f76;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.session22 button:hover {
+    background: #11665f;
+    transform: translateY(-1px);
+}
+
+/* Connection status */
+
+.s22-status {
+    max-width: 850px;
+    margin: 0 auto 22px;
+    padding: 22px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #dce9e9;
+    border-radius: 13px;
+    box-shadow: 0 4px 14px rgba(30, 75, 83, 0.06);
+}
+
+.s22-status p {
+    margin: 0;
+    color: #536779;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Online users panel */
+
+.s22-users {
+    max-width: 850px;
+    margin: 0 auto 22px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #dce9e9;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px rgba(30, 75, 83, 0.07);
+}
+
+.s22-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.s22-heading h2 {
+    margin: 0;
+}
+
+.s22-heading span {
+    padding: 7px 12px;
+    background: #e5f8ee;
+    border: 1px solid #c5ecd5;
+    border-radius: 20px;
+    color: #19834d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.s22-users > p {
+    padding: 22px;
+    background: #f5f9fa;
+    border-radius: 9px;
+    color: #758797;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Individual user */
+
+.s22-user {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 17px;
+    margin-bottom: 11px;
+    background: #f5fafb;
+    border: 1px solid #e0eded;
+    border-radius: 10px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.s22-user:hover {
+    border-color: #8ed5c3;
+    transform: translateX(3px);
+}
+
+.s22-avatar {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: #dff5ec;
+    border: 1px solid #bce8d5;
+    border-radius: 50%;
+    color: #167b58;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.s22-user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+    min-width: 0;
+}
+
+.s22-user-info strong {
+    color: #263f54;
+    font-size: 15px;
+}
+
+.s22-user-info small {
+    color: #81919f;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.s22-online-dot {
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+    background: #22b875;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(34, 184, 117, 0.12);
+}
+
+.s22-online-text {
+    color: #19945e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Activity logs */
+
+.s22-logs {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #dce9e9;
+    border-radius: 13px;
+    box-shadow: 0 4px 14px rgba(30, 75, 83, 0.06);
+}
+
+.s22-logs p {
+    padding: 10px 13px;
+    margin: 8px 0;
+    background: #edf5fc;
+    border-left: 3px solid #5598d2;
+    border-radius: 5px;
+    color: #46647e;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .session22 {
+        padding: 22px 13px;
+    }
+
+    .session22 h1 {
+        font-size: 23px;
+        margin-bottom: 24px;
+    }
+
+    .s22-login,
+    .s22-users,
+    .s22-logs {
+        padding: 18px;
+    }
+
+    .s22-status {
+        padding: 17px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .s22-user {
+        gap: 10px;
+        padding: 13px;
+    }
+
+    .s22-avatar {
+        width: 38px;
+        height: 38px;
+    }
+
+    .s22-heading {
+        align-items: flex-start;
+    }
+}

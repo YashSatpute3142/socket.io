@@ -1,0 +1,353 @@
+/* Session23.css */
+
+.session23 {
+    --s23-primary: #3157d5;
+    --s23-primary-dark: #2443ad;
+    --s23-peach: #ffb99f;
+    --s23-mint: #bcebd9;
+    --s23-bg: #f4f6fc;
+    --s23-text: #202943;
+    --s23-muted: #778099;
+    --s23-border: #e3e7f1;
+
+    width: min(1100px, 94%);
+    margin: 35px auto;
+    padding: 30px;
+    color: var(--s23-text);
+    background: var(--s23-bg);
+    border: 1px solid var(--s23-border);
+    border-radius: 20px;
+    font-family: Inter, "Segoe UI", sans-serif;
+    box-sizing: border-box;
+}
+
+.session23 * {
+    box-sizing: border-box;
+}
+
+.session23 h1 {
+    margin: 0 0 28px;
+    color: var(--s23-primary-dark);
+    font-size: clamp(24px, 4vw, 32px);
+    font-weight: 800;
+    text-align: center;
+}
+
+.session23 h2 {
+    margin: 0 0 20px;
+    color: var(--s23-text);
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.session23 button,
+.session23 input,
+.session23 select {
+    font: inherit;
+}
+
+/* Login */
+
+.s23-login {
+    width: min(420px, 100%);
+    margin: 35px auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: #ffffff;
+    border: 1px solid var(--s23-border);
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(35, 55, 110, 0.07);
+}
+
+.s23-login h2 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.s23-login input,
+.s23-send input,
+.s23-chat select {
+    width: 100%;
+    padding: 13px 15px;
+    color: var(--s23-text);
+    background: #fbfcff;
+    border: 1px solid var(--s23-border);
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.s23-login input:focus,
+.s23-send input:focus,
+.s23-chat select:focus {
+    border-color: var(--s23-primary);
+    box-shadow: 0 0 0 3px rgba(49, 87, 213, 0.12);
+}
+
+/* Buttons */
+
+.session23 button {
+    padding: 11px 18px;
+    color: #ffffff;
+    background: var(--s23-primary);
+    border: none;
+    border-radius: 10px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.session23 button:hover {
+    background: var(--s23-primary-dark);
+    transform: translateY(-1px);
+}
+
+.session23 button:active {
+    transform: translateY(0);
+}
+
+/* User and connection status */
+
+.s23-status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+    padding: 17px 20px;
+    background: #ffffff;
+    border: 1px solid var(--s23-border);
+    border-radius: 14px;
+}
+
+.s23-status p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.s23-status p:nth-child(2) {
+    color: #16865d;
+}
+
+/* Chat */
+
+.s23-chat {
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid var(--s23-border);
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(35, 55, 110, 0.05);
+}
+
+.s23-chat select {
+    max-width: 260px;
+    margin-bottom: 18px;
+    cursor: pointer;
+}
+
+/* Messages area */
+
+.s23-messages {
+    height: 390px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    overflow-y: auto;
+    background: #f5f7fd;
+    border: 1px solid var(--s23-border);
+    border-radius: 14px;
+}
+
+.s23-messages::-webkit-scrollbar,
+.s23-logs::-webkit-scrollbar {
+    width: 7px;
+}
+
+.s23-messages::-webkit-scrollbar-thumb,
+.s23-logs::-webkit-scrollbar-thumb {
+    background: #c8d0e6;
+    border-radius: 10px;
+}
+
+/* Individual message bubbles */
+
+.s23-message {
+    width: fit-content;
+    max-width: 75%;
+    min-width: 130px;
+    padding: 12px 15px;
+    border-radius: 14px;
+    overflow-wrap: anywhere;
+}
+
+.s23-message.mine {
+    align-self: flex-end;
+    background: #e3eaff;
+    border: 1px solid #cbd8ff;
+    border-bottom-right-radius: 4px;
+}
+
+.s23-message.theirs {
+    align-self: flex-start;
+    background: #dff5eb;
+    border: 1px solid #c4e9d8;
+    border-bottom-left-radius: 4px;
+}
+
+.s23-message strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--s23-primary-dark);
+    font-size: 13px;
+}
+
+.s23-message p {
+    margin: 0 0 8px;
+    color: var(--s23-text);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.s23-message small {
+    display: block;
+    color: var(--s23-muted);
+    font-size: 11px;
+    text-align: right;
+}
+
+/* Typing indicator */
+
+.s23-typing {
+    margin: 12px 4px;
+    color: #16865d;
+    font-size: 13px;
+    font-weight: 650;
+    font-style: italic;
+}
+
+/* Chat actions */
+
+.s23-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin: 16px 0;
+}
+
+.s23-actions button {
+    color: var(--s23-primary-dark);
+    background: #e9edff;
+    border: 1px solid #d3dcff;
+}
+
+.s23-actions button:hover {
+    color: #ffffff;
+    background: var(--s23-primary);
+}
+
+/* Message input */
+
+.s23-send {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.s23-send input {
+    flex: 1;
+    min-width: 0;
+    background: #ffffff;
+}
+
+.s23-send button {
+    min-width: 90px;
+    padding: 13px 20px;
+    background: var(--s23-primary);
+}
+
+/* Activity logs */
+
+.s23-logs {
+    max-height: 250px;
+    margin-top: 24px;
+    padding: 22px;
+    overflow-y: auto;
+    background: #ffffff;
+    border: 1px solid var(--s23-border);
+    border-radius: 16px;
+}
+
+.s23-logs h2 {
+    margin-bottom: 15px;
+}
+
+.s23-logs p {
+    margin: 0;
+    padding: 10px 4px;
+    color: var(--s23-muted);
+    border-bottom: 1px solid #edf0f7;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.s23-logs p:last-child {
+    border-bottom: none;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    .session23 {
+        width: 96%;
+        margin: 15px auto;
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .s23-login,
+    .s23-chat {
+        padding: 18px;
+    }
+
+    .s23-status {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .s23-messages {
+        height: 340px;
+        padding: 12px;
+    }
+
+    .s23-message {
+        max-width: 90%;
+    }
+
+    .s23-send {
+        gap: 8px;
+    }
+
+    .s23-send button {
+        min-width: 72px;
+        padding: 12px;
+    }
+
+    .s23-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    .s23-send {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .s23-send button {
+        width: 100%;
+    }
+}

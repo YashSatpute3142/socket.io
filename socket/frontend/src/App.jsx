@@ -10,6 +10,8 @@ import Session18 from "./sessions/Session18";
 import Session19 from "./sessions/Session19";
 import Session20 from "./sessions/Session20";
 import Session21 from "./sessions/Session21";
+import Session22 from "./sessions/Session22";
+import Session23 from "./sessions/Session23";
 
 
 function App() {
@@ -24,7 +26,9 @@ function App() {
         // <Session18 />
         // <Session19 />
         // <Session20 />
-        <Session21 />
+        // <Session21 />
+        // <Session22 />
+        <Session23 />
 
   )
 }
