@@ -8,6 +8,8 @@ import Session16 from "./sessions/Session16";
 import Session17 from "./sessions/Session17";
 import Session18 from "./sessions/Session18";
 import Session19 from "./sessions/Session19";
+import Session20 from "./sessions/Session20";
+import Session21 from "./sessions/Session21";
 
 
 function App() {
@@ -20,7 +22,9 @@ function App() {
         // <Session16 />
         // <Session17 />
         // <Session18 />
-        <Session19 />
+        // <Session19 />
+        // <Session20 />
+        <Session21 />
 
   )
 }

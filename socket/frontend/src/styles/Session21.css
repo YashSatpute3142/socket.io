@@ -1,0 +1,286 @@
+/* Session21.css */
+
+.session21 {
+    min-height: 100vh;
+    padding: 35px 24px;
+    background: #f4f5fc;
+    color: #29334a;
+    font-family: Arial, sans-serif;
+}
+
+.session21 h1 {
+    text-align: center;
+    color: #5945a5;
+    font-size: 30px;
+    margin-bottom: 32px;
+}
+
+.session21 h2 {
+    color: #5945a5;
+    font-size: 21px;
+    margin: 0 0 20px;
+}
+
+/* Login */
+
+.s21-login {
+    max-width: 420px;
+    margin: 0 auto 25px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e1def4;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(65, 54, 120, 0.08);
+}
+
+.s21-login input {
+    display: block;
+    width: 100%;
+    padding: 13px 14px;
+    margin-bottom: 15px;
+    border: 1px solid #d9d6eb;
+    border-radius: 8px;
+    background: #fbfaff;
+    color: #29334a;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.s21-login input:focus,
+.s21-send input:focus {
+    border-color: #7865ce;
+    box-shadow: 0 0 0 3px rgba(120, 101, 206, 0.12);
+}
+
+/* Common buttons */
+
+.session21 button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #6552b5;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.session21 button:hover {
+    background: #4e3d9b;
+    transform: translateY(-1px);
+}
+
+/* Connection status */
+
+.s21-status {
+    max-width: 850px;
+    margin: 0 auto 22px;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #e1def4;
+    border-radius: 13px;
+    box-shadow: 0 4px 14px rgba(65, 54, 120, 0.06);
+}
+
+.s21-status p {
+    margin: 0;
+    color: #536078;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Chat panel */
+
+.s21-chat {
+    max-width: 850px;
+    margin: 0 auto 22px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e1def4;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px rgba(65, 54, 120, 0.07);
+}
+
+.s21-chat label {
+    display: block;
+    margin-bottom: 8px;
+    color: #536078;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.s21-chat select {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 15px;
+    border: 1px solid #d9d6eb;
+    border-radius: 8px;
+    background: #fbfaff;
+    color: #29334a;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+}
+
+.s21-chat select:focus {
+    border-color: #7865ce;
+}
+
+/* Message history */
+
+.s21-messages {
+    min-height: 180px;
+    max-height: 400px;
+    overflow-y: auto;
+    margin: 20px 0;
+    padding: 15px;
+    background: #f7f7fd;
+    border: 1px solid #e7e5f2;
+    border-radius: 11px;
+}
+
+.s21-message {
+    width: fit-content;
+    max-width: 85%;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    background: #e9f8fb;
+    border: 1px solid #c9edf2;
+    border-left: 4px solid #25a9bb;
+    border-radius: 9px;
+    overflow-wrap: anywhere;
+}
+
+.s21-message strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #167d91;
+    font-size: 14px;
+}
+
+.s21-message p {
+    margin: 0 0 7px;
+    color: #34485b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.s21-message small {
+    display: block;
+    color: #7a8998;
+    font-size: 11px;
+}
+
+/* Send message */
+
+.s21-send {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.s21-send input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid #d9d6eb;
+    border-radius: 8px;
+    background: #fbfaff;
+    color: #29334a;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.s21-send button {
+    background: #e78b45;
+    flex-shrink: 0;
+}
+
+.s21-send button:hover {
+    background: #ce7130;
+}
+
+/* Activity logs */
+
+.s21-logs {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e1def4;
+    border-radius: 13px;
+    box-shadow: 0 4px 14px rgba(65, 54, 120, 0.06);
+}
+
+.s21-logs p {
+    padding: 10px 13px;
+    margin: 8px 0;
+    background: #fff7ed;
+    border-left: 3px solid #e78b45;
+    border-radius: 5px;
+    color: #775536;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* Scrollbar */
+
+.s21-messages::-webkit-scrollbar {
+    width: 7px;
+}
+
+.s21-messages::-webkit-scrollbar-thumb {
+    background: #c8c3e3;
+    border-radius: 10px;
+}
+
+.s21-messages::-webkit-scrollbar-track {
+    background: #f0eff8;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .session21 {
+        padding: 22px 13px;
+    }
+
+    .session21 h1 {
+        font-size: 23px;
+        margin-bottom: 24px;
+    }
+
+    .s21-login,
+    .s21-chat,
+    .s21-logs {
+        padding: 18px;
+    }
+
+    .s21-status {
+        padding: 17px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .s21-send {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .s21-send button {
+        width: 100%;
+    }
+
+    .s21-message {
+        max-width: 95%;
+    }
+}

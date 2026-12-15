@@ -1,0 +1,170 @@
+/* Session20.css */
+
+.session20 {
+    min-height: 100vh;
+    padding: 35px 24px;
+    background: #f2f7fb;
+    color: #243247;
+    font-family: Arial, sans-serif;
+}
+
+.session20 h1 {
+    text-align: center;
+    color: #2456a6;
+    font-size: 30px;
+    margin-bottom: 32px;
+}
+
+.session20 h2 {
+    color: #087f83;
+    font-size: 21px;
+    margin: 0 0 20px;
+}
+
+.s20-panel {
+    max-width: 850px;
+    margin: 0 auto 22px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #dce8f0;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(36, 67, 100, 0.07);
+}
+
+.s20-panel label {
+    display: block;
+    margin: 14px 0 7px;
+    color: #40546b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.s20-panel input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    border: 1px solid #cbd9e5;
+    border-radius: 8px;
+    outline: none;
+    background: #fbfdff;
+    color: #243247;
+    font-size: 15px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.s20-panel input:focus {
+    border-color: #168c91;
+    box-shadow: 0 0 0 3px rgba(22, 140, 145, 0.12);
+}
+
+.s20-panel button {
+    padding: 11px 19px;
+    margin: 5px 8px 5px 0;
+    border: none;
+    border-radius: 8px;
+    background: #2864b5;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.s20-panel button:hover:not(:disabled) {
+    background: #194d94;
+    transform: translateY(-1px);
+}
+
+.s20-panel button:disabled {
+    background: #aab9ca;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.s20-panel p {
+    color: #52657a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.s20-panel p strong {
+    color: #243247;
+}
+
+.s20-task {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 17px;
+    margin-bottom: 11px;
+    background: #f0faf9;
+    border: 1px solid #ccece7;
+    border-left: 4px solid #159b91;
+    border-radius: 9px;
+}
+
+.s20-task strong {
+    color: #24536a;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.s20-task small {
+    color: #718397;
+    font-size: 12px;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.s20-log {
+    padding: 10px 13px;
+    margin: 8px 0 !important;
+    background: #f1f6ff;
+    border-left: 3px solid #4b7ed0;
+    border-radius: 5px;
+    color: #405a7b !important;
+    font-size: 13px !important;
+    overflow-wrap: anywhere;
+}
+
+.s20-error {
+    max-width: 850px;
+    margin: 0 auto 20px;
+    padding: 13px 16px;
+    background: #fff0ee;
+    border: 1px solid #ffc9c1;
+    border-left: 4px solid #ed6557;
+    border-radius: 8px;
+    color: #c13e32;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .session20 {
+        padding: 22px 13px;
+    }
+
+    .session20 h1 {
+        font-size: 23px;
+        margin-bottom: 24px;
+    }
+
+    .s20-panel {
+        padding: 18px;
+    }
+
+    .s20-task {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .s20-task small {
+        text-align: left;
+    }
+
+    .s20-panel button {
+        margin-bottom: 8px;
+    }
+}
